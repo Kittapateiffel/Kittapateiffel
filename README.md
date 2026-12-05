@@ -1,6 +1,6 @@
 # Kittapat “Eiffel” Pithakpornsin — portfolio site
 
-This is a self-contained static website. The page, styles, scripts, and optimized photographs are included in this folder; no build step or third-party JavaScript is needed.
+This is a static website with no build step. The page, styles, project scripts, and optimized photographs are included here; the Cloudflare Web Analytics beacon loads from Cloudflare.
 
 ## Preview
 
