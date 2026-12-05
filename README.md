@@ -11,3 +11,7 @@ Open `index.html` in a modern browser. For local hosting, run `python3 -m http.s
 Upload the complete folder to a static host such as GitHub Pages, Netlify, or Cloudflare Pages. Keep the relative `assets/` folder beside `index.html`.
 
 The content is based on the supplied FIBO portfolio and selected project photos from the supplied Drive folder. An unrelated portfolio PDF in that folder was excluded.
+
+## Analytics
+
+This site uses Cloudflare Web Analytics for aggregate page views, visits, referrers, and browser/device and country breakdowns. Open the private dashboard at [dash.cloudflare.com](https://dash.cloudflare.com/) → **Observability → Analytics → Web analytics**.
